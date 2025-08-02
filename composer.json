@@ -1,0 +1,6 @@
+{
+  "name": "telegram/php-bot",
+  "require": {
+    "ext-curl": "*"
+  }
+}

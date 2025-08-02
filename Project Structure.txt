@@ -1,0 +1,8 @@
+📁 Project Structure
+├── .htaccess
+├── Dockerfile
+├── docker-compose.yml
+├── composer.json
+├── index.php
+├── users.json
+├── error.log
